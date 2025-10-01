@@ -1,0 +1,63 @@
+THE BOOK "Statistical processing of exam session results (tables)"
+{
+  CONTENT
+  {
+  }
+  INTRODUCTION
+  {
+  }
+  CHAPTERS
+  {
+    Chapter 1. Setting the task
+    {
+    }
+    Chapter 2. User's Guide
+    {
+    }
+    Chapter 3. Programmer's Guide
+    {
+      Sub-chapter 3.1. Description of the data structure
+      {
+      }
+      Sub-chapter 3.2. Description of algorithms of the "Record" class
+      {
+      }
+      Sub-chapter 3.3. Description of algorithms of the "Viewed table" class
+      {
+      }
+      Sub-chapter 3.4. Description of algorithms of the "Sorted table" class
+      {
+      }
+      Sub-chapter 3.5. Description of algorithms of the "Hash table" class
+      {
+      }
+      Sub-chapter 3.6. Description of algorithms of the "Table tree" class
+      {
+      }
+      Sub-chapter 3.7. Description of the algorithm of the control program
+      {
+      }
+      Sub-chapter 3.8. Description of the program structure
+      {
+      }
+    }
+    Chapter 4. Research
+    {
+    }
+  }
+  CONCLUSION
+  {
+    1
+    {
+    }
+  }
+  LITERATURE
+  {
+    2
+    {
+    }
+  }
+  APPLICATIONS
+  {
+  }
+}
